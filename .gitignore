@@ -1,0 +1,29 @@
+# Streamlit
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Data backups (keep the main data file)
+data_storage.json.bak
+data_storage.json.tmp
+data_storage.json.v3bak
+data_storage_old.json
+
+# Local media references
+aim/
+
+# Media uploads
+media/*
+!media/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

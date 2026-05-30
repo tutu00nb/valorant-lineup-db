@@ -1,0 +1,83 @@
+{
+  "maps": {
+    "亚海悬城 (Ascent)": [
+      {
+        "agent": "猎枭 (Sova)",
+        "name": "B包点防守 - 探B大侦察箭",
+        "skill_type": "侦察箭 (Recon Bolt)",
+        "description": "站在B包点靠墙箱子上方，紧贴角落。瞄准B大窗户左上角的云层与建筑交界处，使用两段蓄力和一次弹跳。该箭矢会落在B大门外墙上，扫描整个B大通道。",
+        "media_url": "https://images.contentstack.io/v3/assets/bltb6530b271fddd0b1/bltc825c6589eda7717/5eb7cdc6ee88132a6f6cf725/V_AGENTS_5873x3286_Sova_CoreSkills_Recon.jpg",
+        "id": "3c88dd7d-e20a-4f85-9027-4c48bb65ee21",
+        "created_at": "2026-05-30T19:41:47.206270+00:00",
+        "updated_at": "2026-05-30T19:41:47.206270+00:00",
+        "favorite": false,
+        "tags": []
+      },
+      {
+        "agent": "猎枭 (Sova)",
+        "name": "hhhh",
+        "skill_type": "侦察箭 (Recon Bolt)",
+        "description": "hhhhhhh",
+        "media_url": "media/1.png",
+        "id": "8494f0dc-f8f0-47dc-9030-0614033eccf8",
+        "created_at": "2026-05-30T19:49:50.493678+00:00",
+        "updated_at": "2026-05-30T19:49:50.493678+00:00",
+        "favorite": false,
+        "tags": []
+      },
+      {
+        "agent": "铁壁",
+        "name": "搭配丰富",
+        "skill_type": "111111",
+        "description": "认定的人都有",
+        "media_url": "media/2.png",
+        "id": "b7441d51-75fe-4148-9f0d-a00a9346f28f",
+        "created_at": "2026-05-30T20:12:55.348766+00:00",
+        "updated_at": "2026-05-30T20:12:55.348766+00:00",
+        "favorite": false,
+        "tags": []
+      },
+      {
+        "agent": "海神",
+        "name": "心情确实是",
+        "skill_type": "色情色情双色球",
+        "description": "色情色色强强事实上确实",
+        "media_url": "media/屏幕截图 2024-10-22 103256.png",
+        "id": "27a1e67d-994d-4ffe-b178-631fdc1204f8",
+        "created_at": "2026-05-30T20:19:24.805080+00:00",
+        "updated_at": "2026-05-30T20:19:24.805080+00:00",
+        "favorite": false,
+        "tags": []
+      }
+    ],
+    "幽邃地窟": [
+      {
+        "agent": "猎枭 (Sova)",
+        "name": "A门秒杀箭",
+        "skill_type": "冲击箭 (Shock Bolt)",
+        "description": "123",
+        "media_url": "C:/Users/21315/desktop/sov/aim/1.png",
+        "id": "2260165a-fbfb-4f1b-a7e2-e91d75847283",
+        "created_at": "2026-05-30T19:41:47.206270+00:00",
+        "updated_at": "2026-05-30T19:41:47.206270+00:00",
+        "favorite": false,
+        "tags": []
+      }
+    ],
+    "莲华古城": [
+      {
+        "agent": "海神",
+        "name": "11111111",
+        "skill_type": "11111111",
+        "description": "11111111",
+        "media_url": "media/屏幕截图 2024-11-02 135032.png",
+        "id": "68c6b39a-9ce9-4908-8341-dac28a63cd7d",
+        "created_at": "2026-05-30T20:20:24.607430+00:00",
+        "updated_at": "2026-05-30T20:20:24.607430+00:00",
+        "favorite": false,
+        "tags": []
+      }
+    ]
+  },
+  "version": 4
+}
